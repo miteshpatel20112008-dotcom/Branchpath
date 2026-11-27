@@ -1,0 +1,4 @@
+- [ ] Add M.Tech & PhD navigation and public guidance route
+- [ ] Add branch-aware postgraduate data, forms, results, college tiers, and disclaimers
+- [ ] Update footer discovery link and verify build/runtime health
+- [x] Add and verify selected engineering-themed homepage animations
